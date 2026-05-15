@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #08060d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 15% 4%, rgba(216, 180, 106, 0.14), transparent 24rem),
+    radial-gradient(circle at 88% 12%, rgba(104, 61, 147, 0.22), transparent 30rem),
+    radial-gradient(circle at 50% 100%, rgba(46, 71, 118, 0.24), transparent 34rem),
+    linear-gradient(145deg, #08060d 0%, #120a1f 48%, #171020 100%);
+  color: #fff8ea;
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto w-full max-w-7xl px-5 py-16 sm:px-8 lg:px-10 lg:py-24;
+  }
+
+  .glass-card {
+    @apply border border-champagne/20 bg-white/[0.055] shadow-soft backdrop-blur-2xl;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.28em] text-champagne;
+  }
+
+  .section-title {
+    @apply mt-3 font-display text-3xl leading-tight text-cream sm:text-4xl lg:text-5xl;
+  }
+
+  .section-copy {
+    @apply mt-4 max-w-3xl text-base leading-8 text-muted sm:text-lg;
+  }
+
+  .gold-button {
+    @apply inline-flex min-h-14 items-center justify-center rounded-2xl bg-gradient-to-r from-[#D8B46A] via-[#F2DDA0] to-[#B9883E] bg-[length:200%_100%] px-6 py-4 text-center text-sm font-bold text-[#1a1020] shadow-glow transition hover:-translate-y-0.5 hover:animate-shimmer hover:shadow-[0_0_54px_rgba(216,180,106,0.32)] focus:outline-none focus:ring-2 focus:ring-[#F2DDA0]/70;
+  }
+
+  .ghost-button {
+    @apply inline-flex min-h-14 items-center justify-center rounded-2xl border border-champagne/25 bg-white/[0.045] px-6 py-4 text-center text-sm font-semibold text-cream transition hover:-translate-y-0.5 hover:border-champagne/55 hover:bg-white/[0.08] focus:outline-none focus:ring-2 focus:ring-champagne/50;
+  }
+
+  .field {
+    @apply w-full rounded-2xl border border-champagne/20 bg-black/20 px-4 py-3 text-cream outline-none transition placeholder:text-muted/45 focus:border-champagne/60 focus:ring-2 focus:ring-champagne/20;
+  }
+
+  .label {
+    @apply mb-2 block text-sm font-semibold text-cream;
+  }
+
+  .help {
+    @apply mt-2 text-sm leading-6 text-muted;
+  }
+}
+
+.sound-wave span {
+  transform-origin: bottom;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}
